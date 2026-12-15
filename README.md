@@ -15,6 +15,8 @@ app-carrinho-compra/
 │   ├── ItemTest.php
 │   └── PedidoTest.php
 ├── composer.json
+├── composer.lock
+├── index.php    
 └── phpunit.xml
 ```
  
