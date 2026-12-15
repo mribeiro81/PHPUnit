@@ -40,7 +40,7 @@ O PHPUnit é instalado **por projeto**, como dependência de desenvolvimento (`-
 composer require --dev "phpunit/phpunit:~11.0"
 ```
  
-> ⚠️ **Atenção ao `^` no Windows:** o comando `composer` roda através do `cmd`, onde o `^` é caractere de escape e é removido. `composer require --dev phpunit/phpunit ^11` vira `11` (versão exata 11.0.0) e pode falhar. Use `~11.0` (equivale a `>=11.0 <12.0`), `11.*` ou `^^11`.
+> **Atenção ao `^` no Windows:** o comando `composer` roda através do `cmd`, onde o `^` é caractere de escape e é removido. `composer require --dev phpunit/phpunit ^11` vira `11` (versão exata 11.0.0) e pode falhar. Use `~11.0` (equivale a `>=11.0 <12.0`), `11.*` ou `^^11`.
  
 ### Criar o `phpunit.xml`
  
@@ -124,22 +124,7 @@ Todos os comandos são executados na **raiz do projeto**.
 ```powershell
 vendor\bin\phpunit
 ```
- 
-Saída esperada:
- 
-```
-PHPUnit 11.5.x by Sebastian Bergmann and contributors.
- 
-Runtime:       PHP 8.2.x
-Configuration: C:\...\app-carrinho-compra\phpunit.xml
- 
-...............                                                   15 / 15 (100%)
- 
-Time: 00:00.040, Memory: 8.00 MB
- 
-OK (15 tests, 22 assertions)
-```
- 
+  
 ### Comandos úteis
  
 ```powershell
@@ -247,20 +232,7 @@ $env:XDEBUG_MODE = "coverage"
 ```powershell
 vendor\bin\phpunit --coverage-text
 ```
- 
-```
-Code Coverage Report:
-  Summary:
-  Classes: 100.00% (3/3)
-  Methods: 100.00% (14/14)
-  Lines:   100.00% (32/32)
- 
-App\CarrinhoCompra
-  Methods: 100.00% ( 3/ 3)   Lines: 100.00% (  8/  8)
-App\Item
-  Methods: 100.00% ( 5/ 5)   Lines: 100.00% (  6/  6)
-...
-```
+
  
 **Relatório em HTML (mais completo):**
  
@@ -284,7 +256,7 @@ Remove-Item Env:XDEBUG_MODE
  
 > Adicione `coverage/` ao `.gitignore`.
  
-> 💡 **Cobertura não é qualidade.** 100% de cobertura significa que todas as linhas **rodaram**, não que foram **bem verificadas**. Use o relatório para encontrar código não testado (por exemplo, o ramo `else` de um `if`), não como meta absoluta.
+> **Cobertura não é qualidade.** 100% de cobertura significa que todas as linhas **rodaram**, não que foram **bem verificadas**. Use o relatório para encontrar código não testado (por exemplo, o ramo `else` de um `if`), não como meta absoluta.
  
 ---
  
